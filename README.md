@@ -6,12 +6,6 @@ From Jundiaí, self-taught, focused on technical and academic growth. I bring di
 
 ---
 
-## Objective
-
-Looking for a backend internship opportunity, where I can apply my skills in Python, APIs and databases while keeping growing as a developer.
-
----
-
 ## Technical Skills
 
 **Languages:**
