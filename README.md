@@ -1,4 +1,4 @@
-# Felipe Barbosa Santos &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C3EF5?style=for-the-badge)](https://felipebsa.github.io/)
+# Felipe Barbosa Santos &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; [![Técnico](https://img.shields.io/badge/Portf%C3%B3lio-T%C3%A9cnico-556B2F?style=for-the-badge&labelColor=F5EFDC)](https://felipebsa-site.netlify.app/tecnico/)
 
 
 **Backend Developer | Systems Development Student at ETEC Vasco Antonio Venchiarutti**
