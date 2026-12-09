@@ -66,7 +66,7 @@ Repositories where I document my learning process on specific topics:
 | [hackerrank_studies](https://github.com/felipebsa/hackerrank_studies) | Daily practice of programming logic and Python on HackerRank, with every challenge and note written in English, to keep my fundamentals sharp for technical interviews. | Python |
 | [JS-Studies](https://github.com/felipebsa/JS-Studies) | JavaScript fundamentals and DOM manipulation, focused on frontend integration with REST APIs | JavaScript · HTML5 |
 | [Language-C](https://github.com/felipebsa/Language-C) | C/C++ studies focused on algorithmic problem-solving, training for OBI (Brazilian Informatics Olympiad). | C · C++ |
-| [frontend-study](https://github.com/felipebsa/frotend-study) | Tailwind CSS, React and Next.js, from basics to advanced, with notes and small experiments | Tailwind CSS · React · Next.js |
+| [frontend-study](https://github.com/felipebsa/frontend-study) | Tailwind CSS, React and Next.js, from basics to advanced, with notes and small experiments | Tailwind CSS · React · Next.js |
 | [ai-study](https://github.com/felipebsa/ai-study) | How AI, agents and MCP work, and how to use them to build and review websites | LLMs · AI Agents · MCP · Prompt Engineering |
 | [web-business-study](https://github.com/felipebsa/web-business-study) | SEO, payments, CI/CD and selling websites to local businesses | SEO · Payments · CI/CD · GitHub Actions |
 
