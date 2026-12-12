@@ -63,9 +63,9 @@ Repositories where I document my learning process on specific topics:
 | [Backend-Learning](https://github.com/felipebsa/Backend-Learning) | Backend development journey — FastAPI, SQLAlchemy 2.0, full CRUD, project structure | Python · FastAPI · SQLAlchemy · Alembic · Pytest |
 | [architecture-studies](https://github.com/felipebsa/architecture-studies) | Software architecture theory (architectural styles, patterns, SOLID, dependency inversion), connected to my own projects like LocTis and Nippon-System | Software Architecture · Architectural Styles · Design Patterns · SOLID · SRP · DIP |
 | [sql-study](https://github.com/felipebsa/sql-study) | Raw SQL practice (JOINs, GROUP BY, HAVING, subqueries) using the real schema from Nippon Detail & Custom, as a complement to daily SQLAlchemy usage | PostgreSQL |
-| [hackerrank_studies](https://github.com/felipebsa/hackerrank_studies) | Daily practice of programming logic and Python on HackerRank, with every challenge and note written in English, to keep my fundamentals sharp for technical interviews. | Python |
+| [logic_studies](https://github.com/felipebsa/logic_studies) | Daily Python problem-solving for OBI (Brazilian Informatics Olympiad) and technical interviews: HackerRank, past OBI tasks, patterns and SQL | Python · SQL · Algorithms |
 | [JS-Studies](https://github.com/felipebsa/JS-Studies) | JavaScript fundamentals and DOM manipulation, focused on frontend integration with REST APIs | JavaScript · HTML5 |
-| [Language-C](https://github.com/felipebsa/Language-C) | C/C++ studies focused on algorithmic problem-solving, training for OBI (Brazilian Informatics Olympiad). | C · C++ |
+| [Language-C](https://github.com/felipebsa/Language-C) | C and C++ studies for algorithmic problem-solving, kept for the later phases of OBI | C · C++ |
 | [frontend-study](https://github.com/felipebsa/frontend-study) | Tailwind CSS, React and Next.js, from basics to advanced, with notes and small experiments | Tailwind CSS · React · Next.js |
 | [ai-study](https://github.com/felipebsa/ai-study) | How AI, agents and MCP work, and how to use them to build and review websites | LLMs · AI Agents · MCP · Prompt Engineering |
 | [web-business-study](https://github.com/felipebsa/web-business-study) | SEO, payments, CI/CD and selling websites to local businesses | SEO · Payments · CI/CD · GitHub Actions |
