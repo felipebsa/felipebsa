@@ -1,0 +1,110 @@
+# Felipe Barbosa Santos
+
+[English](README.md)
+
+**Desenvolvedor backend | Estudante de Desenvolvimento de Sistemas na ETEC Vasco Antonio Venchiarutti**
+
+Faço sistemas web com Python, FastAPI e PostgreSQL, e sites para negócios locais em Jundiaí.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-felipebsa.com.br-556B2F?style=for-the-badge&labelColor=F5EFDC)](https://felipebsa.com.br/tecnico/)
+
+## Tecnologias
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-2F4F4F?style=flat-square)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**Bancos de dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Front-end**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+**3D e animação (estudando)**
+
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+
+**Ferramentas e deploy**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+
+## Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Nidaris](https://github.com/felipebsa/Nidaris) | SaaS multi-tenant para locadores: imóveis, contratos, aluguéis e relatórios, com dados isolados por locador | FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · Pytest · Next.js |
+| [Nippon-System](https://github.com/felipebsa/Nippon-System) | Sistema de gestão para uma estética automotiva, em produção com cliente real. [Site](https://nippon-detail.netlify.app/) | FastAPI · PostgreSQL · SQLAlchemy · Alembic · JavaScript |
+| [barbershop-booking](https://github.com/felipebsa/barbershop-booking) | Agendamento para barbearia, com painel do dono e Pix simulado. [Demo](https://felipebsa.com.br/clientes/barbearia/index.html) | FastAPI · PostgreSQL · Alembic · Pytest · Docker · Astro |
+| [woodshop-lsa](https://github.com/felipebsa/woodshop-lsa) | Site e demo de sistema de gestão para uma marcenaria sob medida. [Site](https://felipebsa.com.br/clientes/lsa/) | Astro · Tailwind CSS · Blender |
+| [CVVJ](https://github.com/felipebsa/CVVJ) | Coleção de veículos antigos: cadastro, histórico de serviços e fotos | FastAPI · SQLAlchemy · SQLite · JavaScript |
+
+### Projetos em equipe (ETEC)
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Democrápsulas](https://github.com/etecvav26-1C2-03/democrapsulas) | Cápsulas do tempo coletivas, trancadas até a data de abertura. Fiz o servidor | FastAPI · PostgreSQL · Alembic · Pytest · Docker |
+| [Áurea Den](https://github.com/etecvav26-1C2-03/aurea-den) | Catálogo de filmes com contas e painel de admin. Back-end, JavaScript e liderança do projeto. [Site](https://aurea-den.netlify.app/) | FastAPI · PostgreSQL · SQLAlchemy · JavaScript |
+
+### Projetos menores
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [felipebsa-site](https://github.com/felipebsa/felipebsa-site) | Meu site, com o portfólio técnico e a vitrine para clientes. [Site](https://felipebsa.com.br/) | Astro · Tailwind CSS · GSAP |
+| [cat-snake](https://github.com/felipebsa/cat-snake) | Mascote 2D animado, um gato com uma cobra no lugar do rabo, em Web Component sem dependências. [Demo](https://felipebsa.github.io/cat-snake/) | JavaScript · SVG |
+
+## Repositórios de estudo
+
+| Repositório | Foco |
+|---|---|
+| [Backend-Learning](https://github.com/felipebsa/Backend-Learning) | FastAPI, SQLAlchemy 2.0, Alembic e Pytest |
+| [architecture-studies](https://github.com/felipebsa/architecture-studies) | Estilos arquiteturais, fluxo de dependência e SOLID |
+| [sql-study](https://github.com/felipebsa/sql-study) | PostgreSQL puro: JOINs, GROUP BY, HAVING e subqueries |
+| [logic-studies](https://github.com/felipebsa/logic-studies) | Algoritmos em Python: problemas da OBI e do HackerRank |
+| [3d-web-study](https://github.com/felipebsa/3d-web-study) | Three.js e GSAP, com quatro labs até agora |
+| [frontend-study](https://github.com/felipebsa/frontend-study) | Tailwind CSS, com React e Next.js em seguida |
+| [ai-study](https://github.com/felipebsa/ai-study) | LLMs, RAG e agentes de IA. No começo: roteiro pronto, anotações em breve |
+| [web-business-study](https://github.com/felipebsa/web-business-study) | SEO, pagamentos e deploy de sites para negócios locais. No começo: roteiro pronto, anotações em breve |
+| [JS-Studies](https://github.com/felipebsa/JS-Studies) | JavaScript, DOM e fetch |
+| [Language-C](https://github.com/felipebsa/Language-C) | Exercícios de C e C++ |
+| [provao-paulista-studies](https://github.com/felipebsa/provao-paulista-studies) | Anotações para o Provão Paulista, por matéria |
+
+## Conquistas
+
+- **Medalha de Prata**, OBMASP (olimpíada paulista de matemática, nível 3)
+- **Medalha de Bronze**, OLISP (olimpíada paulista de interpretação de texto, nível 3)
+- **Menção Honrosa**, OBMEP (nível 3, fase 2)
+- **Destaque**, OLITEF (olimpíada de educação financeira, nível 3), 68/74
+
+## Agora
+
+- Técnico em Desenvolvimento de Sistemas, de 2026 a dezembro de 2028 (previsto)
+- Construindo o [concept-lab](https://github.com/felipebsa/concept-lab), plataforma bilíngue para aprender programação por conceitos
+- Inglês: B2 (intermediário-avançado)
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipebsa/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:felipessantosbsa@gmail.com)
