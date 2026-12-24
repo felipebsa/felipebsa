@@ -1,12 +1,10 @@
-# Felipe Barbosa Santos
+<a href="https://felipebsa.com.br/tecnico/"><img src="assets/portfolio.pt-BR.svg" alt="Felipe Barbosa. Ver o portfólio" width="100%"></a>
 
 [English](README.md)
 
 **Desenvolvedor backend | Estudante de Desenvolvimento de Sistemas na ETEC Vasco Antonio Venchiarutti**
 
 Faço sistemas web com Python, FastAPI e PostgreSQL, e sites para negócios locais em Jundiaí.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-felipebsa.com.br-556B2F?style=for-the-badge&labelColor=F5EFDC)](https://felipebsa.com.br/tecnico/)
 
 ## Tecnologias
 
@@ -37,7 +35,7 @@ Faço sistemas web com Python, FastAPI e PostgreSQL, e sites para negócios loca
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
-**3D e animação (estudando)**
+**3D e animação**
 
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)
@@ -46,6 +44,7 @@ Faço sistemas web com Python, FastAPI e PostgreSQL, e sites para negócios loca
 **Ferramentas e deploy**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
@@ -61,7 +60,9 @@ Faço sistemas web com Python, FastAPI e PostgreSQL, e sites para negócios loca
 | [woodshop-lsa](https://github.com/felipebsa/woodshop-lsa) | Site e demo de sistema de gestão para uma marcenaria sob medida. [Site](https://felipebsa.com.br/clientes/lsa/) | Astro · Tailwind CSS · Blender |
 | [CVVJ](https://github.com/felipebsa/CVVJ) | Coleção de veículos antigos: cadastro, histórico de serviços e fotos | FastAPI · SQLAlchemy · SQLite · JavaScript |
 
-### Projetos em equipe (ETEC)
+### Projetos em equipe
+
+Criei o [Anseris Team](https://github.com/anseris-team), uma organização de desenvolvimento de software, e lidero o primeiro grupo dela, o [Anseris Den](https://github.com/etecvav26-1C2-03), da turma 1C2 da ETEC. [Site](https://etecvav26-1c2-03.github.io/)
 
 | Projeto | O que é | Stack |
 |---|---|---|
