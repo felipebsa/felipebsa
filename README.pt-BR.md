@@ -1,6 +1,6 @@
 <a href="https://felipebsa.com.br/tecnico/"><img src="assets/portfolio.pt-BR.svg" alt="Felipe Barbosa. Ver o portfólio" width="100%"></a>
 
-[English](README.md)
+<p align="right"><a href="README.md"><img src="assets/lang-en.svg" alt="English" height="30"></a><a href="README.pt-BR.md"><img src="assets/lang-pt-on.svg" alt="Português" height="30"></a></p>
 
 ## Tecnologias
 

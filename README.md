@@ -1,6 +1,6 @@
 <a href="https://felipebsa.com.br/en/tecnico/"><img src="assets/portfolio.svg" alt="Felipe Barbosa. Visit the portfolio" width="100%"></a>
 
-[Português](README.pt-BR.md)
+<p align="right"><a href="README.md"><img src="assets/lang-en-on.svg" alt="English" height="30"></a><a href="README.pt-BR.md"><img src="assets/lang-pt.svg" alt="Português" height="30"></a></p>
 
 ## Skills
 
