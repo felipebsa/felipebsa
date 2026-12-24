@@ -2,10 +2,6 @@
 
 [Português](README.pt-BR.md)
 
-**Backend developer | Systems Development student at ETEC Vasco Antonio Venchiarutti**
-
-I build web systems with Python, FastAPI and PostgreSQL, and websites for local businesses in Jundiaí, Brazil.
-
 ## Skills
 
 **Backend**

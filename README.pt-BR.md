@@ -2,10 +2,6 @@
 
 [English](README.md)
 
-**Desenvolvedor backend | Estudante de Desenvolvimento de Sistemas na ETEC Vasco Antonio Venchiarutti**
-
-Faço sistemas web com Python, FastAPI e PostgreSQL, e sites para negócios locais em Jundiaí.
-
 ## Tecnologias
 
 **Backend**
