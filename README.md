@@ -14,6 +14,7 @@
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Databases**
 
@@ -43,6 +44,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 
 ## Featured projects
 
@@ -84,7 +86,6 @@ I created [Anseris Team](https://github.com/anseris-team), a software developmen
 | [web-business-study](https://github.com/felipebsa/web-business-study) | SEO, payments and deploys for local business sites. Just starting: roadmap ready, notes to come |
 | [JS-Studies](https://github.com/felipebsa/JS-Studies) | JavaScript, DOM and fetch |
 | [Language-C](https://github.com/felipebsa/Language-C) | C and C++ exercises |
-| [provao-paulista-studies](https://github.com/felipebsa/provao-paulista-studies) | Notes for the Provão Paulista entrance exam, by subject |
 
 ## Achievements
 
@@ -97,7 +98,7 @@ I created [Anseris Team](https://github.com/anseris-team), a software developmen
 
 - Technical course in Systems Development, 2026 to December 2028 (expected)
 - Building [concept-lab](https://github.com/felipebsa/concept-lab), a bilingual platform to learn programming through concepts
-- English: B2 (upper-intermediate)
+- English: B2 
 
 ## Contact
 
