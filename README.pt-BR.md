@@ -14,6 +14,7 @@
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Bancos de dados**
 
@@ -43,6 +44,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 
 ## Projetos em destaque
 
@@ -97,7 +99,7 @@ Criei o [Anseris Team](https://github.com/anseris-team), uma organização de de
 
 - Técnico em Desenvolvimento de Sistemas, de 2026 a dezembro de 2028 (previsto)
 - Construindo o [concept-lab](https://github.com/felipebsa/concept-lab), plataforma bilíngue para aprender programação por conceitos
-- Inglês: B2 (intermediário-avançado)
+- Inglês: B2
 
 ## Contato
 
