@@ -60,10 +60,10 @@
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [Nidaris](https://github.com/felipebsa/Nidaris) | SaaS multi-tenant para locadores: imóveis, contratos, aluguéis e relatórios, com dados isolados por locador | FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · Pytest · Next.js |
+| [Nidaris](https://github.com/felipebsa/Nidaris) | SaaS multi-tenant para locadores: imóveis, contratos, aluguéis e relatórios, com dados isolados por locador. [Site](https://nidaris.felipebsa.com.br) · [Painel](https://app-nidaris.felipebsa.com.br) | FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · Pytest · Next.js |
 | [Nippon-System](https://github.com/felipebsa/Nippon-System) | Sistema de gestão para uma estética automotiva, em produção com cliente real. [Site](https://nippon-detail.netlify.app/) | FastAPI · PostgreSQL · SQLAlchemy · Alembic · JavaScript |
-| [barbershop-booking](https://github.com/felipebsa/barbershop-booking) | Agendamento para barbearia, com painel do dono e Pix simulado. [Demo](https://felipebsa.com.br/clientes/barbearia/index.html) | FastAPI · PostgreSQL · Alembic · Pytest · Docker · Astro |
-| [woodshop-lsa](https://github.com/felipebsa/woodshop-lsa) | Site e demo de sistema de gestão para uma marcenaria sob medida. [Site](https://felipebsa.com.br/clientes/lsa/) | Astro · Tailwind CSS · Blender |
+| [barbershop-booking](https://github.com/felipebsa/barbershop-booking) | Agendamento para barbearia, com painel do dono e Pix simulado. [Demo](https://barbearia-production-c437e2b9.up.railway.app) | FastAPI · PostgreSQL · Alembic · Pytest · Docker · Astro |
+| [woodshop-lsa](https://github.com/felipebsa/woodshop-lsa) | Site e demo de sistema de gestão para uma marcenaria sob medida. [Site](https://woodshop.felipebsa.com.br) | Astro · Tailwind CSS · Blender |
 | [CVVJ](https://github.com/felipebsa/CVVJ) | Coleção de veículos antigos: cadastro, histórico de serviços e fotos | FastAPI · SQLAlchemy · SQLite · JavaScript |
 
 ### Projetos em equipe
@@ -72,8 +72,8 @@ Criei o [Anseris Team](https://github.com/anseris-team), uma organização de de
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [Democrápsulas](https://github.com/etecvav26-1C2-03/democrapsulas) | Cápsulas do tempo coletivas, trancadas até a data de abertura. Fiz o servidor | FastAPI · PostgreSQL · Alembic · Pytest · Docker |
-| [Áurea Den](https://github.com/etecvav26-1C2-03/aurea-den) | Catálogo de filmes com contas e painel de admin. Back-end, JavaScript e liderança do projeto. [Site](https://aurea-den.netlify.app/) | FastAPI · PostgreSQL · SQLAlchemy · JavaScript |
+| [Democrápsulas](https://github.com/etecvav26-1C2-03/democrapsulas) | Cápsulas do tempo coletivas, trancadas até a data de abertura. Fiz o servidor. [Site](https://democrapsulas.felipebsa.com.br) | FastAPI · PostgreSQL · Alembic · Pytest · Docker |
+| [Áurea Den](https://github.com/etecvav26-1C2-03/aurea-den) | Catálogo de filmes com contas e painel de admin. Back-end, JavaScript e liderança do projeto. [Site](https://aureaden.felipebsa.com.br) | FastAPI · PostgreSQL · SQLAlchemy · JavaScript |
 
 ### Projetos menores
 
