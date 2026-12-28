@@ -2,9 +2,11 @@
 
 <h3>Felipe Barbosa Santos</h3>
 
-<p>I build backends with Python, FastAPI and PostgreSQL, and my goal is to become an AI engineer.</p>
+<p>I'm a backend developer working with Python, FastAPI and PostgreSQL, and I study Systems Development at ETEC. My goal is to become an AI engineer.</p>
 
-<p>Right now I'm working on <a href="https://github.com/felipebsa/Nidaris">Nidaris</a>, a SaaS that helps landlords manage properties, contracts and rent payments.</p>
+<p>Right now I'm building <a href="https://github.com/felipebsa/Nidaris">Nidaris</a>, a SaaS for landlords to manage properties, contracts and rent, and the management system for <a href="https://github.com/felipebsa/woodshop-lsa">LSA</a>, a custom furniture shop.</p>
+
+<p>I also created <a href="https://github.com/anseris-team">Anseris Team</a>, a software development organization, and lead its first group, where we build projects like <a href="https://github.com/etecvav26-1C2-03/democrapsulas">Democrápsulas</a>.</p>
 
 <p><samp>[ <b>English</b> ] [ <a href="README.pt-BR.md">Português</a> ]</samp></p>
 
@@ -104,6 +106,7 @@ I created [Anseris Team](https://github.com/anseris-team), a software developmen
 ## Currently
 
 - Technical course in Systems Development, 2026 to December 2028 (expected)
+- Building [Nidaris](https://github.com/felipebsa/Nidaris), a multi-tenant SaaS for landlords
 - Building [concept-lab](https://github.com/felipebsa/concept-lab), a bilingual platform to learn programming through concepts
 - English: B2 
 

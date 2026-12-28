@@ -2,9 +2,11 @@
 
 <h3>Felipe Barbosa Santos</h3>
 
-<p>Desenvolvo back-end com Python, FastAPI e PostgreSQL, e meu objetivo é ser engenheiro de IA.</p>
+<p>Sou desenvolvedor back-end, trabalho com Python, FastAPI e PostgreSQL e estudo Desenvolvimento de Sistemas na ETEC. Meu objetivo é ser engenheiro de IA.</p>
 
-<p>Agora estou trabalhando no <a href="https://github.com/felipebsa/Nidaris">Nidaris</a>, um SaaS que ajuda proprietários a cuidar de imóveis, contratos e aluguéis.</p>
+<p>Agora estou construindo o <a href="https://github.com/felipebsa/Nidaris">Nidaris</a>, um SaaS para locadores cuidarem de imóveis, contratos e aluguéis, e o sistema de gestão da <a href="https://github.com/felipebsa/woodshop-lsa">LSA</a>, uma marcenaria sob medida.</p>
+
+<p>Também criei o <a href="https://github.com/anseris-team">Anseris Team</a>, uma organização de desenvolvimento de software, e lidero o primeiro grupo dela, onde fazemos projetos como o <a href="https://github.com/etecvav26-1C2-03/democrapsulas">Democrápsulas</a>.</p>
 
 <p><samp>[ <a href="README.md">English</a> ] [ <b>Português</b> ]</samp></p>
 
@@ -105,6 +107,7 @@ Criei o [Anseris Team](https://github.com/anseris-team), uma organização de de
 ## Agora
 
 - Técnico em Desenvolvimento de Sistemas, de 2026 a dezembro de 2028 (previsto)
+- Construindo o [Nidaris](https://github.com/felipebsa/Nidaris), SaaS multi-tenant para locadores
 - Construindo o [concept-lab](https://github.com/felipebsa/concept-lab), plataforma bilíngue para aprender programação por conceitos
 - Inglês: B2
 
