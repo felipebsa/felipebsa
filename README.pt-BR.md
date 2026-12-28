@@ -1,6 +1,14 @@
-<a href="https://felipebsa.com.br/tecnico/"><img src="assets/portfolio.pt-BR.svg" alt="Felipe Barbosa. Ver o portfólio" width="100%"></a>
+<a href="https://felipebsa.com.br/tecnico/"><picture><source media="(max-width: 600px)" srcset="assets/site-card-wide.pt-BR.svg"><img src="assets/site-card.pt-BR.svg" alt="Ver o portfólio em felipebsa.com.br" align="right"></picture></a>
 
-<p align="right"><a href="README.md"><img src="assets/lang-en.svg" alt="English" height="30"></a><a href="README.pt-BR.md"><img src="assets/lang-pt-on.svg" alt="Português" height="30"></a></p>
+<h1>Felipe Barbosa</h1>
+
+<p>Desenvolvedor back-end: Python, FastAPI, PostgreSQL.</p>
+
+<p>Também crio sites para negócios locais em Jundiaí, SP. Estudante de Desenvolvimento de Sistemas na ETEC.</p>
+
+<p><samp>[ <a href="README.md">English</a> ] [ <b>Português</b> ]</samp></p>
+
+<br clear="both">
 
 ## Tecnologias
 

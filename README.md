@@ -1,6 +1,14 @@
-<a href="https://felipebsa.com.br/en/tecnico/"><img src="assets/portfolio.svg" alt="Felipe Barbosa. Visit the portfolio" width="100%"></a>
+<a href="https://felipebsa.com.br/en/tecnico/"><picture><source media="(max-width: 600px)" srcset="assets/site-card-wide.svg"><img src="assets/site-card.svg" alt="Visit the portfolio at felipebsa.com.br" align="right"></picture></a>
 
-<p align="right"><a href="README.md"><img src="assets/lang-en-on.svg" alt="English" height="30"></a><a href="README.pt-BR.md"><img src="assets/lang-pt.svg" alt="Português" height="30"></a></p>
+<h1>Felipe Barbosa</h1>
+
+<p>Backend developer: Python, FastAPI, PostgreSQL.</p>
+
+<p>I also build websites for local businesses in Jundiaí, Brazil. Systems Development student at ETEC.</p>
+
+<p><samp>[ <b>English</b> ] [ <a href="README.pt-BR.md">Português</a> ]</samp></p>
+
+<br clear="both">
 
 ## Skills
 
