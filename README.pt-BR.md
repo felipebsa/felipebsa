@@ -1,10 +1,10 @@
 <a href="https://felipebsa.com.br/tecnico/"><picture><source media="(max-width: 600px)" srcset="assets/site-card-wide.pt-BR.svg"><img src="assets/site-card.pt-BR.svg" alt="Ver o portfólio em felipebsa.com.br" align="right"></picture></a>
 
-<h3>Felipe Barbosa</h3>
+<h3>Felipe Barbosa Santos</h3>
 
-<p>Desenvolvedor back-end: Python, FastAPI, PostgreSQL.</p>
+<p>Desenvolvo back-end com Python, FastAPI e PostgreSQL, e meu objetivo é ser engenheiro de IA.</p>
 
-<p>Também crio sites para negócios locais em Jundiaí, SP. Estudante de Desenvolvimento de Sistemas na ETEC.</p>
+<p>Agora estou trabalhando no <a href="https://github.com/felipebsa/Nidaris">Nidaris</a>, um SaaS que ajuda proprietários a cuidar de imóveis, contratos e aluguéis.</p>
 
 <p><samp>[ <a href="README.md">English</a> ] [ <b>Português</b> ]</samp></p>
 

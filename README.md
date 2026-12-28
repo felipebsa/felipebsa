@@ -1,10 +1,10 @@
 <a href="https://felipebsa.com.br/en/tecnico/"><picture><source media="(max-width: 600px)" srcset="assets/site-card-wide.svg"><img src="assets/site-card.svg" alt="Visit the portfolio at felipebsa.com.br" align="right"></picture></a>
 
-<h3>Felipe Barbosa</h3>
+<h3>Felipe Barbosa Santos</h3>
 
-<p>Backend developer: Python, FastAPI, PostgreSQL.</p>
+<p>I build backends with Python, FastAPI and PostgreSQL, and my goal is to become an AI engineer.</p>
 
-<p>I also build websites for local businesses in Jundiaí, Brazil. Systems Development student at ETEC.</p>
+<p>Right now I'm working on <a href="https://github.com/felipebsa/Nidaris">Nidaris</a>, a SaaS that helps landlords manage properties, contracts and rent payments.</p>
 
 <p><samp>[ <b>English</b> ] [ <a href="README.pt-BR.md">Português</a> ]</samp></p>
 
