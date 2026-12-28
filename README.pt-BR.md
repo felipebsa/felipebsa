@@ -53,6 +53,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 
 ## Projetos em destaque
@@ -95,7 +96,6 @@ Criei o [Anseris Team](https://github.com/anseris-team), uma organização de de
 | [web-business-study](https://github.com/felipebsa/web-business-study) | SEO, pagamentos e deploy de sites para negócios locais. No começo: roteiro pronto, anotações em breve |
 | [JS-Studies](https://github.com/felipebsa/JS-Studies) | JavaScript, DOM e fetch |
 | [Language-C](https://github.com/felipebsa/Language-C) | Exercícios de C e C++ |
-| [provao-paulista-studies](https://github.com/felipebsa/provao-paulista-studies) | Anotações para o Provão Paulista, por matéria |
 
 ## Conquistas
 
