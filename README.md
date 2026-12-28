@@ -62,6 +62,7 @@
 |---|---|---|
 | [Nidaris](https://github.com/felipebsa/Nidaris) | Multi-tenant SaaS for landlords: properties, contracts, rent payments and reports, with isolated data per landlord. [Site](https://nidaris.felipebsa.com.br) · [App](https://app-nidaris.felipebsa.com.br) | FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · Pytest · Next.js |
 | [Nippon-System](https://github.com/felipebsa/Nippon-System) | Management system for a car detailing shop, in production with a real client. [Site](https://nippon-detail.netlify.app/) | FastAPI · PostgreSQL · SQLAlchemy · Alembic · JavaScript |
+| [home-server](https://github.com/felipebsa/home-server) | My home PC turned into a server: automatic deploys with rollback, nightly database backups and no open ports. It hosts four of the projects on this page | Linux · Docker · Caddy · Cloudflare Tunnel · PostgreSQL |
 | [barbershop-booking](https://github.com/felipebsa/barbershop-booking) | Booking for a barbershop, with an owner dashboard and simulated Pix payment. [Demo](https://barbearia-production-c437e2b9.up.railway.app) | FastAPI · PostgreSQL · Alembic · Pytest · Docker · Astro |
 | [woodshop-lsa](https://github.com/felipebsa/woodshop-lsa) | Website and management system demo for a custom furniture shop. [Site](https://woodshop.felipebsa.com.br) | Astro · Tailwind CSS · Blender |
 | [CVVJ](https://github.com/felipebsa/CVVJ) | Vintage vehicle collection: registration, service history and photo upload | FastAPI · SQLAlchemy · SQLite · JavaScript |
