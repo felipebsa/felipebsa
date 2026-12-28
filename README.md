@@ -1,6 +1,6 @@
 <a href="https://felipebsa.com.br/en/tecnico/"><picture><source media="(max-width: 600px)" srcset="assets/site-card-wide.svg"><img src="assets/site-card.svg" alt="Visit the portfolio at felipebsa.com.br" align="right"></picture></a>
 
-<h1>Felipe Barbosa</h1>
+<h3>Felipe Barbosa</h3>
 
 <p>Backend developer: Python, FastAPI, PostgreSQL.</p>
 
