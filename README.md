@@ -88,7 +88,6 @@ I created [Anseris Team](https://github.com/anseris-team), a software developmen
 | Repository | Focus | Stack |
 |---|---|---|
 | [Backend-Learning](https://github.com/felipebsa/Backend-Learning) | FastAPI, SQLAlchemy 2.0, Alembic and Pytest | Python · FastAPI · SQLAlchemy · Alembic · Pytest |
-| [home-server](https://github.com/felipebsa/home-server) | My PC as a server: auto deploy with rollback, backups and no open ports | Linux · Docker · Caddy · Cloudflare Tunnel · PostgreSQL |
 | [architecture-studies](https://github.com/felipebsa/architecture-studies) | Architectural styles, dependency flow and SOLID | Software Architecture · Architectural Styles · Design Patterns · SOLID · SRP · DIP |
 | [sql-study](https://github.com/felipebsa/sql-study) | Plain PostgreSQL: JOINs, GROUP BY, HAVING and subqueries | SQL · PostgreSQL |
 | [logic-studies](https://github.com/felipebsa/logic-studies) | Python algorithms: OBI and HackerRank problems | Python · Algorithms · Data Structures |
