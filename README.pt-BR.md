@@ -85,18 +85,18 @@ Criei o [Anseris Team](https://github.com/anseris-team), uma organização de de
 
 ## Repositórios de estudo
 
-| Repositório | Foco |
-|---|---|
-| [Backend-Learning](https://github.com/felipebsa/Backend-Learning) | FastAPI, SQLAlchemy 2.0, Alembic e Pytest |
-| [architecture-studies](https://github.com/felipebsa/architecture-studies) | Estilos arquiteturais, fluxo de dependência e SOLID |
-| [sql-study](https://github.com/felipebsa/sql-study) | PostgreSQL puro: JOINs, GROUP BY, HAVING e subqueries |
-| [logic-studies](https://github.com/felipebsa/logic-studies) | Algoritmos em Python: problemas da OBI e do HackerRank |
-| [3d-web-study](https://github.com/felipebsa/3d-web-study) | Three.js e GSAP, com quatro labs até agora |
-| [frontend-study](https://github.com/felipebsa/frontend-study) | Tailwind CSS, com React e Next.js em seguida |
-| [ai-study](https://github.com/felipebsa/ai-study) | LLMs, RAG e agentes de IA. No começo: roteiro pronto, anotações em breve |
-| [web-business-study](https://github.com/felipebsa/web-business-study) | SEO, pagamentos e deploy de sites para negócios locais. No começo: roteiro pronto, anotações em breve |
-| [JS-Studies](https://github.com/felipebsa/JS-Studies) | JavaScript, DOM e fetch |
-| [Language-C](https://github.com/felipebsa/Language-C) | Exercícios de C e C++ |
+| Repositório | Foco | Stack |
+|---|---|---|
+| [Backend-Learning](https://github.com/felipebsa/Backend-Learning) | FastAPI, SQLAlchemy 2.0, Alembic e Pytest | Python · FastAPI · SQLAlchemy · Alembic · Pytest |
+| [architecture-studies](https://github.com/felipebsa/architecture-studies) | Estilos arquiteturais, fluxo de dependência e SOLID | Software Architecture · Architectural Styles · Design Patterns · SOLID · SRP · DIP |
+| [sql-study](https://github.com/felipebsa/sql-study) | PostgreSQL puro: JOINs, GROUP BY, HAVING e subqueries | SQL · PostgreSQL |
+| [logic-studies](https://github.com/felipebsa/logic-studies) | Algoritmos em Python: problemas da OBI e do HackerRank | Python · Algorithms · Data Structures |
+| [3d-web-study](https://github.com/felipebsa/3d-web-study) | Three.js e GSAP, com quatro labs até agora | Three.js · GSAP · Blender · WebGL |
+| [frontend-study](https://github.com/felipebsa/frontend-study) | Tailwind CSS, com React e Next.js em seguida | Tailwind CSS · React · Next.js |
+| [ai-study](https://github.com/felipebsa/ai-study) | LLMs, RAG e agentes de IA. No começo: roteiro pronto, anotações em breve | LLMs · AI Agents · MCP · Prompt Engineering |
+| [web-business-study](https://github.com/felipebsa/web-business-study) | SEO, pagamentos e deploy de sites para negócios locais. No começo: roteiro pronto, anotações em breve | SEO · Payments · CI/CD · GitHub Actions |
+| [JS-Studies](https://github.com/felipebsa/JS-Studies) | JavaScript, DOM e fetch | JavaScript · HTML5 |
+| [Language-C](https://github.com/felipebsa/Language-C) | Exercícios de C e C++ | C · C++ |
 
 ## Conquistas
 
