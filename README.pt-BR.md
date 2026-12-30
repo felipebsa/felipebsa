@@ -64,7 +64,7 @@
 | [Nippon-System](https://github.com/felipebsa/Nippon-System) | Sistema de gestão para uma estética automotiva, em produção com cliente real. [Site](https://nippon-detail.netlify.app/) | FastAPI · PostgreSQL · SQLAlchemy · Alembic · JavaScript |
 | [home-server](https://github.com/felipebsa/home-server) | Meu PC de casa virou servidor: deploy automático com volta para a versão anterior, backup do banco toda noite e nenhuma porta aberta. Hospeda quatro dos projetos desta página | Linux · Docker · Caddy · Cloudflare Tunnel · PostgreSQL |
 | [barbershop-booking](https://github.com/felipebsa/barbershop-booking) | Agendamento para barbearia, com painel do dono e Pix simulado. [Demo](https://barbearia-production-c437e2b9.up.railway.app) | FastAPI · PostgreSQL · Alembic · Pytest · Docker · Astro |
-| [woodshop-lsa](https://github.com/felipebsa/woodshop-lsa) | Site e demo de sistema de gestão para uma marcenaria sob medida. [Site](https://woodshop.felipebsa.com.br) | Astro · Tailwind CSS · Blender |
+| [woodshop-lsa](https://github.com/felipebsa/woodshop-lsa) | Site e sistema de produção para uma marcenaria sob medida: pedidos, materiais, prazos e a fila da oficina. [Site](https://woodshop.felipebsa.com.br) · [Demo](https://felipebsa.com.br/demo/lsa/) | FastAPI · PostgreSQL · React · Astro · Tailwind CSS · Blender |
 | [CVVJ](https://github.com/felipebsa/CVVJ) | Coleção de veículos antigos: cadastro, histórico de serviços e fotos | FastAPI · SQLAlchemy · SQLite · JavaScript |
 
 ### Projetos em equipe
